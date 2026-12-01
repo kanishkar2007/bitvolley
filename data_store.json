@@ -1,0 +1,54 @@
+{
+  "profiles": [
+    {
+      "id": "a_kg7e9ifmtua4nqi",
+      "username": "chandru01",
+      "password_plain": "chandru01@",
+      "full_name": "chandru",
+      "role": "admin",
+      "jersey_number": 0,
+      "position": "Coach",
+      "phone": "",
+      "is_active": true,
+      "created_at": "2026-09-09T15:54:56.682Z"
+    },
+    {
+      "full_name": "Jayanth",
+      "username": "j31",
+      "password_plain": "spike@31",
+      "jersey_number": 31,
+      "position": "Libero",
+      "phone": "8903347047",
+      "height_cm": 172,
+      "role": "player",
+      "is_active": true,
+      "id": "p_ih431snmtua677c",
+      "created_at": "2026-09-09T15:56:08.568Z"
+    }
+  ],
+  "sessions": [
+    {
+      "title": "evening",
+      "session_date": "2026-09-09",
+      "session_time": "5 to 6 30",
+      "session_type": "Practice",
+      "otp": "592163",
+      "expires_at": "2026-09-09T17:57:07.558Z",
+      "is_active": false,
+      "notes": "focus",
+      "id": "s_7uk35krmtua7gpy",
+      "created_at": "2026-09-09T15:57:07.558Z"
+    }
+  ],
+  "records": [
+    {
+      "id": "rec_sb0fusnmtua7vl3",
+      "session_id": "s_7uk35krmtua7gpy",
+      "player_id": "p_ih431snmtua677c",
+      "status": "present",
+      "marked_at": "2026-09-09T15:57:26.823Z",
+      "otp_entered": "592163",
+      "is_verified": true
+    }
+  ]
+}

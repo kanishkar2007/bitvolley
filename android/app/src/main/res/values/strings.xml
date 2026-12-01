@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SpikePro Volleyball</string>
+    <string name="title_activity_main">SpikePro Volleyball</string>
+    <string name="package_name">com.volleyball.attendance</string>
+    <string name="custom_url_scheme">com.volleyball.attendance</string>
+</resources>
